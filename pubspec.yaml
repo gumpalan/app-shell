@@ -36,11 +36,17 @@ dependencies:
   device_info_plus: ^13.3.0
   flutter_svg: ^2.3.0
   core_api:
-    path: ../app-core-api
+    git:
+      url: https://github.com/gumpalan/app-core-api.git
+      ref: v1.0.0
   core_ui:
-    path: ../app-core-ui
+    git:
+      url: https://github.com/gumpalan/app-core-ui.git
+      ref: v1.0.0
   mod_iot:
-    path: ../app-mod-iot
+    git:
+      url: https://github.com/gumpalan/app-mod-iot.git
+      ref: v1.0.0
   local_auth: ^3.0.2
 
 dev_dependencies:

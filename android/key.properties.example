@@ -1,0 +1,5 @@
+# Salin berkas ini menjadi android/key.properties.
+storePassword=
+keyPassword=
+keyAlias=upload
+storeFile=../upload-keystore.jks
